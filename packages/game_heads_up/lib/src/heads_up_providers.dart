@@ -36,9 +36,8 @@ final AutoDisposeFutureProvider<List<WordDeck>> headsUpDecksProvider =
 /// Em teste, sobrescrever esta fabrica injeta gestos falsos sem plugin algum.
 final Provider<TiltSource Function()> tiltSourceFactoryProvider =
     Provider<TiltSource Function()>(
-  (ref) => supportsMotionSensors
-      ? AccelerometerTiltSource.new
-      : NoopTiltSource.new,
+  (ref) =>
+      supportsMotionSensors ? AccelerometerTiltSource.new : NoopTiltSource.new,
 );
 
 final NotifierProvider<HeadsUpController, HeadsUpState?>

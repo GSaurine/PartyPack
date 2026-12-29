@@ -42,7 +42,6 @@ class HeadsUpGameOverScreen extends ConsumerWidget {
                 ?.copyWith(fontWeight: FontWeight.w800),
           ),
           const SizedBox(height: Spacing.xl),
-
           for (var i = 0; i < table.length; i++)
             ListTile(
               contentPadding: EdgeInsets.zero,
@@ -72,7 +71,6 @@ class HeadsUpGameOverScreen extends ConsumerWidget {
                     ?.copyWith(fontWeight: FontWeight.w700),
               ),
             ),
-
           if (state.allCorrectWords.isNotEmpty) ...[
             const SizedBox(height: Spacing.lg),
             Text(

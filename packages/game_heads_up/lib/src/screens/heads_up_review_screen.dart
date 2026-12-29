@@ -53,7 +53,6 @@ class HeadsUpReviewScreen extends ConsumerWidget {
             ),
           ),
           const SizedBox(height: Spacing.lg),
-
           if (turn.attempts.isEmpty)
             Padding(
               padding: const EdgeInsets.symmetric(vertical: Spacing.xl),
@@ -119,9 +118,8 @@ class _AttemptTile extends StatelessWidget {
           : theme.colorScheme.surfaceContainerHighest,
       leading: Icon(
         isCorrect ? Icons.check_circle_rounded : Icons.remove_circle_outline,
-        color: isCorrect
-            ? PartyTheme.success
-            : theme.colorScheme.onSurfaceVariant,
+        color:
+            isCorrect ? PartyTheme.success : theme.colorScheme.onSurfaceVariant,
       ),
       title: Text(
         attempt.word,

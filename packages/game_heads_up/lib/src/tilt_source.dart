@@ -28,8 +28,8 @@ class AccelerometerTiltSource implements TiltSource {
     Stream<AccelerometerEvent>? events,
     Duration samplingPeriod = const Duration(milliseconds: 100),
   }) : _gate = gate ?? TiltGate() {
-    final source = events ??
-        accelerometerEventStream(samplingPeriod: samplingPeriod);
+    final source =
+        events ?? accelerometerEventStream(samplingPeriod: samplingPeriod);
     _subscription = source.listen(_onEvent, onError: _controller.addError);
   }
 

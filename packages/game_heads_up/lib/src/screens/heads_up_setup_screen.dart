@@ -152,7 +152,6 @@ class _HeadsUpSetupScreenState extends ConsumerState<HeadsUpSetupScreen> {
           ),
         ),
         const SizedBox(height: Spacing.lg),
-
         _Label('Quem joga (${widget.roster.length})'),
         Wrap(
           spacing: Spacing.sm,
@@ -170,7 +169,6 @@ class _HeadsUpSetupScreenState extends ConsumerState<HeadsUpSetupScreen> {
           ],
         ),
         const SizedBox(height: Spacing.lg),
-
         _Label('Categoria'),
         Wrap(
           spacing: Spacing.sm,
@@ -193,7 +191,6 @@ class _HeadsUpSetupScreenState extends ConsumerState<HeadsUpSetupScreen> {
             ),
           ),
         const SizedBox(height: Spacing.lg),
-
         _Label('Tempo por turno (segundos)'),
         _Chips(
           values: const [30, 45, 60, 90],
@@ -201,7 +198,6 @@ class _HeadsUpSetupScreenState extends ConsumerState<HeadsUpSetupScreen> {
           onSelected: (v) => setState(() => _seconds = v),
         ),
         const SizedBox(height: Spacing.lg),
-
         _Label('Turnos por jogador'),
         _Chips(
           values: const [1, 2, 3],
@@ -209,7 +205,6 @@ class _HeadsUpSetupScreenState extends ConsumerState<HeadsUpSetupScreen> {
           onSelected: (v) => setState(() => _turnsPerPlayer = v),
         ),
         const SizedBox(height: Spacing.md),
-
         SwitchListTile.adaptive(
           value: _passCostsPoint,
           onChanged: (v) => setState(() => _passCostsPoint = v),

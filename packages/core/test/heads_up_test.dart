@@ -42,8 +42,8 @@ void main() {
     });
 
     test('recusa rodada curta demais', () {
-      final config = headsUpConfig()
-          .copyWith(roundDuration: const Duration(seconds: 5));
+      final config =
+          headsUpConfig().copyWith(roundDuration: const Duration(seconds: 5));
       expect(config.validate(), contains(HeadsUpConfigError.roundTooShort));
     });
 
@@ -142,15 +142,15 @@ void main() {
     });
 
     test('turno de uma palavra so vai direto para a revisao', () {
-      final current =
-          engine.answer(openTurn(maxWords: 1), WordOutcome.correct);
+      final current = engine.answer(openTurn(maxWords: 1), WordOutcome.correct);
       expect(current, isA<HeadsUpTurnReview>());
       expect((current as HeadsUpTurnReview).turnScore, 1);
     });
   });
 
   group('revisao e pontuacao', () {
-    HeadsUpTurnReview reviewWith(List<WordOutcome> outcomes, {
+    HeadsUpTurnReview reviewWith(
+      List<WordOutcome> outcomes, {
       bool passCostsPoint = false,
     }) {
       HeadsUpState current = engine.beginTurn(

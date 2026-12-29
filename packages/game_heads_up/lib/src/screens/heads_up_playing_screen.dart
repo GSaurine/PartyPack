@@ -47,9 +47,7 @@ class _HeadsUpPlayingScreenState extends ConsumerState<HeadsUpPlayingScreen> {
     _tilt.reset();
     _gestures = _tilt.gestures.listen((gesture) {
       _answer(
-        gesture == TiltGesture.down
-            ? WordOutcome.correct
-            : WordOutcome.passed,
+        gesture == TiltGesture.down ? WordOutcome.correct : WordOutcome.passed,
       );
     });
 
@@ -286,7 +284,9 @@ class _FeedbackOverlay extends StatelessWidget {
             mainAxisAlignment: MainAxisAlignment.center,
             children: [
               Icon(
-                isCorrect ? Icons.check_circle_rounded : Icons.skip_next_rounded,
+                isCorrect
+                    ? Icons.check_circle_rounded
+                    : Icons.skip_next_rounded,
                 size: 64,
                 color: Colors.white,
               ),

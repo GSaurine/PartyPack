@@ -36,7 +36,8 @@ class AssetDeckRepository implements DeckRepository {
     final cached = _cache[cacheKey];
     if (cached != null) return cached;
 
-    final indexRaw = await _assets.loadString('$_basePath/$cacheKey/index.json');
+    final indexRaw =
+        await _assets.loadString('$_basePath/$cacheKey/index.json');
     final fileNames = (jsonDecode(indexRaw) as List<dynamic>).cast<String>();
 
     final decks = <WordDeck>[];

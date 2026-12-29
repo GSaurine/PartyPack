@@ -148,15 +148,13 @@ class _PlayersScreenState extends ConsumerState<PlayersScreen> {
                                   bottom: Spacing.sm,
                                 ),
                                 child: ListTile(
-                                  tileColor:
-                                      theme.colorScheme.surfaceContainer,
+                                  tileColor: theme.colorScheme.surfaceContainer,
                                   leading: PlayerAvatar(
                                     id: player.id,
                                     name: player.name,
                                   ),
                                   title: Text(player.name),
-                                  onTap: () =>
-                                      _rename(player.id, player.name),
+                                  onTap: () => _rename(player.id, player.name),
                                   trailing: Row(
                                     mainAxisSize: MainAxisSize.min,
                                     children: [
