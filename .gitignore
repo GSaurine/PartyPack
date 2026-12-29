@@ -1,0 +1,32 @@
+# Dart / Flutter
+.dart_tool/
+.packages
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+pubspec_overrides.yaml
+*.iml
+
+# O lockfile do workspace fica versionado na raiz; os dos membros, nao.
+packages/*/pubspec.lock
+apps/*/pubspec.lock
+
+# Coverage
+coverage/
+*.lcov
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# SO
+.DS_Store
+Thumbs.db
+
+# Plataformas geradas por `flutter create` (mantenha se for customizar)
+apps/party_pack/.gradle/
+apps/party_pack/android/.gradle/
+apps/party_pack/android/local.properties
+apps/party_pack/ios/Pods/
+apps/party_pack/ios/.symlinks/

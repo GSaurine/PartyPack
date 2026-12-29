@@ -1,0 +1,29 @@
+{
+  "id": "stop_infantil",
+  "gameId": "stop",
+  "locale": "pt_BR",
+  "category": "Infantil",
+  "difficulty": "easy",
+  "words": [
+    "Nome",
+    "Animal",
+    "Cor",
+    "Fruta",
+    "Brinquedo",
+    "Desenho animado",
+    "Comida",
+    "Coisa da escola",
+    "Coisa da casa",
+    "Roupa",
+    "Personagem de história",
+    "Doce",
+    "Bicho de estimação",
+    "Coisa que voa",
+    "Coisa grande",
+    "Coisa pequena",
+    "Parte do corpo",
+    "Coisa que tem no parque",
+    "Som que bicho faz",
+    "Super-herói"
+  ]
+}

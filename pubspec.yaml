@@ -1,0 +1,22 @@
+name: party_pack_workspace
+description: Monorepo raiz do Party Pack. Nao e publicado; existe apenas para
+  hospedar o pub workspace e as configuracoes compartilhadas de lint.
+publish_to: none
+
+environment:
+  sdk: ^3.6.0
+
+# Pub workspaces (Dart 3.6+): um unico `flutter pub get` na raiz resolve
+# todos os pacotes abaixo com um lockfile compartilhado.
+workspace:
+  - packages/core
+  - packages/providers
+  - packages/ui_kit
+  - packages/game_bomb
+  - packages/game_stop
+  - packages/game_wavelength
+  - packages/game_heads_up
+  - apps/party_pack
+
+dev_dependencies:
+  flutter_lints: ^5.0.0

@@ -1,0 +1,21 @@
+name: party_pack_providers
+description: Providers compartilhados por todos os jogos — de onde vem o
+  conteudo, o idioma e a aleatoriedade. Sem widgets.
+version: 0.1.0
+publish_to: none
+resolution: workspace
+
+environment:
+  sdk: ^3.6.0
+  flutter: ">=3.27.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_riverpod: ^2.6.1
+  party_pack_core:
+    path: ../core
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter

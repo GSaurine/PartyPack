@@ -1,0 +1,25 @@
+name: game_wavelength
+description: Wavelength — telas e ligacao com Riverpod sobre o engine que vive
+  em party_pack_core.
+version: 0.1.0
+publish_to: none
+resolution: workspace
+
+environment:
+  sdk: ^3.6.0
+  flutter: ">=3.27.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_riverpod: ^2.6.1
+  party_pack_core:
+    path: ../core
+  party_pack_providers:
+    path: ../providers
+  party_pack_ui:
+    path: ../ui_kit
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter

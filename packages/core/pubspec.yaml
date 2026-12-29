@@ -1,0 +1,15 @@
+name: party_pack_core
+description: Regras de jogo do Party Pack em Dart puro. Este pacote nao depende
+  de Flutter, o que mantem toda a logica testavel sem widget algum.
+version: 0.1.0
+publish_to: none
+resolution: workspace
+
+environment:
+  sdk: ^3.6.0
+
+dependencies:
+  meta: ^1.15.0
+
+dev_dependencies:
+  test: ^1.25.0

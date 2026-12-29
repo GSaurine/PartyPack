@@ -1,0 +1,44 @@
+name: party_pack
+description: Party Pack — coletanea de jogos de mesa para um celular so.
+version: 0.1.0+1
+publish_to: none
+resolution: workspace
+
+environment:
+  sdk: ^3.6.0
+  flutter: ">=3.27.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_riverpod: ^2.6.1
+  game_bomb:
+    path: ../../packages/game_bomb
+  game_heads_up:
+    path: ../../packages/game_heads_up
+  game_stop:
+    path: ../../packages/game_stop
+  game_wavelength:
+    path: ../../packages/game_wavelength
+  go_router: ^14.6.2
+  party_pack_core:
+    path: ../../packages/core
+  party_pack_providers:
+    path: ../../packages/providers
+  party_pack_ui:
+    path: ../../packages/ui_kit
+  shared_preferences: ^2.3.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  integration_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/decks/pt_BR/bomb/
+    - assets/decks/pt_BR/stop/
+    - assets/decks/pt_BR/wavelength/
+    - assets/decks/pt_BR/heads_up/

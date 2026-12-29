@@ -1,0 +1,29 @@
+{
+  "id": "wl_polemico",
+  "gameId": "wavelength",
+  "locale": "pt_BR",
+  "category": "Polêmico",
+  "difficulty": "hard",
+  "words": [
+    "Superestimado;Subestimado",
+    "Cafona;Estiloso",
+    "Mancada leve;Mancada imperdoável",
+    "Aceitável;Constrangedor",
+    "Hobby;Vício",
+    "Trabalho fácil;Trabalho pesado",
+    "Presente ruim;Presente ótimo",
+    "Herói;Vilão",
+    "Comida de criança;Comida de adulto",
+    "Gasto besta;Investimento",
+    "Filme ruim;Clássico",
+    "Mentira boba;Mentira grave",
+    "Piada sem graça;Piada genial",
+    "Fofoca inocente;Fofoca cruel",
+    "Coisa de gente jovem;Coisa de gente velha",
+    "Encontro ruim;Encontro perfeito",
+    "Educado;Falso",
+    "Corajoso;Imprudente",
+    "Teimoso;Determinado",
+    "Comida de verdade;Lanche"
+  ]
+}

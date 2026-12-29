@@ -1,0 +1,26 @@
+name: game_heads_up
+description: Quem sou eu — celular na testa, inclinar para baixo acerta e para
+  cima passa. Telas e ponte com o acelerometro sobre o engine do core.
+version: 0.1.0
+publish_to: none
+resolution: workspace
+
+environment:
+  sdk: ^3.6.0
+  flutter: ">=3.27.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_riverpod: ^2.6.1
+  party_pack_core:
+    path: ../core
+  party_pack_providers:
+    path: ../providers
+  party_pack_ui:
+    path: ../ui_kit
+  sensors_plus: ^6.1.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
