@@ -66,10 +66,11 @@ class PlayersController extends Notifier<List<Player>> {
     ]);
   }
 
+  /// [newIndex] ja desconta o jogador retirado de [oldIndex], como o
+  /// `onReorderItem` entrega.
   void reorder(int oldIndex, int newIndex) {
     final players = [...state];
-    final target = newIndex > oldIndex ? newIndex - 1 : newIndex;
-    players.insert(target, players.removeAt(oldIndex));
+    players.insert(newIndex, players.removeAt(oldIndex));
     _commit(players);
   }
 

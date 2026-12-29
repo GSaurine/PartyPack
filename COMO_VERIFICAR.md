@@ -21,7 +21,7 @@ git commit -m "feat: monorepo com Quem sou eu, Bomba, Stop e Wavelength"
 flutter --version
 ```
 
-Precisa ser Dart 3.6.0 ou superior (Flutter 3.27+). Se for mais antigo,
+Precisa ser Flutter 3.44 ou superior. Se for mais antigo,
 `flutter upgrade` — ou me avise e eu troco o workspace por melos.
 
 ## 3. Gerar as pastas de plataforma

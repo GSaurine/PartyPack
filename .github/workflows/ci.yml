@@ -35,7 +35,12 @@ jobs:
         run: dart test --coverage=coverage
 
       - name: Flutter tests
-        run: flutter test
+        run: |
+          for dir in apps/party_pack packages/*/; do
+            if [ -d "$dir/test" ] && [ "$dir" != "packages/core/" ]; then
+              (cd "$dir" && flutter test)
+            fi
+          done
 
   build-web:
     name: Build web
@@ -48,6 +53,9 @@ jobs:
           channel: stable
           cache: true
       - run: flutter pub get
+      - name: Gerar a plataforma web
+        working-directory: apps/party_pack
+        run: flutter create --platforms=web --project-name party_pack .
       - name: Build
         working-directory: apps/party_pack
         run: flutter build web --release --base-href /PartyPack/

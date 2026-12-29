@@ -139,7 +139,7 @@ class _PlayersScreenState extends ConsumerState<PlayersScreen> {
                           )
                         : ReorderableListView.builder(
                             itemCount: players.length,
-                            onReorder: controller.reorder,
+                            onReorderItem: controller.reorder,
                             itemBuilder: (context, index) {
                               final player = players[index];
                               return Padding(

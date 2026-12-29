@@ -1,11 +1,11 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:party_pack_providers/party_pack_providers.dart';
 import 'package:party_pack/src/app.dart';
 import 'package:party_pack/src/data/preferences.dart';
 import 'package:party_pack/src/game_registry.dart';
 import 'package:party_pack_core/party_pack_core.dart';
+import 'package:party_pack_providers/party_pack_providers.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 const decks = [
@@ -114,6 +114,48 @@ void main() {
     await tester.pumpAndSettle();
 
     expect(find.text('1 na mesa'), findsOneWidget);
+  });
+
+  testWidgets('arrastar um jogador muda a ordem da mesa', (tester) async {
+    await tester.pumpWidget(
+      await buildApp(
+        seed: {
+          'flutter.roster.players':
+              '[{"id":"p1","name":"Ana"},{"id":"p2","name":"Bia"},'
+                  '{"id":"p3","name":"Caio"}]',
+        },
+      ),
+    );
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('3 na mesa'));
+    await tester.pumpAndSettle();
+
+    List<String> order() {
+      final names = ['Ana', 'Bia', 'Caio'];
+      double top(String name) => tester.getTopLeft(find.text(name)).dy;
+      return names..sort((a, b) => top(a).compareTo(top(b)));
+    }
+
+    Future<void> drag(String name, double rows) async {
+      final row = tester.getCenter(find.text('Bia')).dy -
+          tester.getCenter(find.text('Ana')).dy;
+      final gesture = await tester.startGesture(
+        tester.getCenter(find.text(name)),
+      );
+      await tester.pump(const Duration(seconds: 1));
+      for (var step = 0; step < 10; step++) {
+        await gesture.moveBy(Offset(0, row.abs() * rows / 10));
+        await tester.pump(const Duration(milliseconds: 100));
+      }
+      await gesture.up();
+      await tester.pumpAndSettle();
+    }
+
+    await drag('Ana', 1.2);
+    expect(order(), ['Bia', 'Ana', 'Caio']);
+
+    await drag('Caio', -2.2);
+    expect(order(), ['Caio', 'Bia', 'Ana']);
   });
 
   testWidgets('o roster e compartilhado com o Quem sou eu', (tester) async {

@@ -133,7 +133,7 @@ Adicionar uma categoria: criar o `.json` e acrescentar o nome do arquivo no
 
 ## Rodando
 
-Requer Flutter 3.27 ou mais recente (pub workspaces precisam de Dart 3.6+).
+Requer Flutter 3.44 ou mais recente.
 
 ```bash
 flutter pub get                        # resolve o workspace inteiro
