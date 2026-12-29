@@ -5,7 +5,7 @@ mão, sem internet.
 
 <!-- TODO: GIF do gameplay aqui. É a primeira coisa que alguém vê. -->
 
-**[Jogar no navegador](#)** · <!-- TODO: link do GitHub Pages -->
+**[Jogar no navegador](https://gsaurine.github.io/PartyPack/)**
 
 ---
 
